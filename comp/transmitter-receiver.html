@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transmitter and Receiver</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: rgba(255, 255, 255, 0.8); /* Slightly transparent background */
+        }
+
+        body {
+            background-image: url('bg1.jpg'); /* Path to your image */
+            background-size: cover; /* Make the background image cover the page */
+            background-position: center; /* Center the background image */
+            background-repeat: repeat; /* Prevent the background from repeating */
+            height: 100vh; /* Make sure the image covers the entire page */
+            margin: 0; /* Remove default margin from the body */
+            font-family: Arial, sans-serif; /* Optional: set font */
+        }
+
+        .form-section {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Transmitter and Receiver</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="home.html">Components Overview</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1>Transmitter and Receiver in Drones</h1>
+
+            <p>The <strong>transmitter</strong> and <strong>receiver</strong> are vital components in drone control systems, responsible for establishing communication between the drone and its operator. The transmitter sends control signals from the pilot, while the receiver on the drone interprets these signals and relays them to the flight controller, allowing for real-time operation and maneuverability.</p>
+            <figure>
+                <img src="t2.jpg" alt="Drone Battery" style="width:300px;">
+                <figcaption>Transmitter And Reciever</figcaption>
+             </figure>
+            <h2>Transmitter (TX)</h2>
+        
+            <p>The transmitter is a hand-held device used by the drone pilot to send control signals to the drone. These signals correspond to the pilot’s inputs, such as adjusting the throttle, yaw, pitch, and roll, or activating specific functions like camera controls or flight modes.</p>
+        
+            <h3>Key Features of a Transmitter</h3>
+        
+            <ul>
+                <li><strong>Channels:</strong> A transmitter can have multiple channels, each representing a different control input. For example, a 6-channel transmitter can control six different functions, including throttle, yaw, pitch, and roll. Advanced transmitters may have more channels to control additional features like gimbal movement or lighting.</li>
+                <li><strong>Frequency:</strong> Modern drone transmitters typically operate on 2.4 GHz or 5.8 GHz frequencies to avoid interference and provide a reliable connection over a long range.</li>
+                <li><strong>Range:</strong> The transmission range varies depending on the transmitter model. High-end transmitters can control drones over several kilometers, while lower-end models may have a more limited range.</li>
+                <li><strong>Mode Selection:</strong> Transmitters come with different modes, such as Mode 1 or Mode 2, which assign the throttle and other controls to different sticks. Mode 2 is the most common, where the left stick controls throttle and yaw, and the right stick controls pitch and roll.</li>
+                <li><strong>Telemetry:</strong> Some transmitters provide real-time feedback from the drone, such as battery voltage, GPS location, or signal strength, helping the pilot monitor critical parameters during flight.</li>
+            </ul>
+        
+            <h2>Receiver (RX)</h2>
+        
+            <p>The receiver is a small device mounted on the drone that receives signals from the transmitter and sends them to the flight controller, which processes the commands and adjusts the drone’s movement accordingly.</p>
+        
+            <h3>Key Features of a Receiver</h3>
+        
+            <ul>
+                <li><strong>Binding:</strong> For the transmitter and receiver to communicate, they must be "bound" or paired. This ensures the receiver only responds to signals from its specific transmitter, preventing interference from other devices.</li>
+                <li><strong>Channels:</strong> Like the transmitter, the receiver must have enough channels to process all the control inputs sent by the transmitter.</li>
+                <li><strong>Signal Types:</strong> Receivers can process different types of signals, such as PWM (Pulse Width Modulation), PPM (Pulse Position Modulation), or SBUS/IBUS (Serial Bus), depending on the drone’s flight controller and the level of control precision needed.</li>
+                <li><strong>Antenna Design:</strong> The placement and design of the receiver's antenna are important for maintaining a strong signal. Some advanced receivers have diversity antennas to improve signal reception and reduce the chances of losing connection.</li>
+            </ul>
+        
+            <h2>Communication and Control</h2>
+        
+            <ul>
+                <li><strong>Control Input:</strong> When the pilot moves the sticks or switches on the transmitter, it sends signals to the receiver. These signals are interpreted as control inputs like throttle increase, directional changes, or activating a feature (e.g., turning on lights).</li>
+                <li><strong>Flight Controller Integration:</strong> The receiver is connected to the flight controller, which processes the incoming commands and translates them into actions, such as adjusting motor speeds, controlling servos, or changing flight modes.</li>
+                <li><strong>Failsafe Mode:</strong> Many receivers have a failsafe feature that activates if the connection between the transmitter and receiver is lost. In this case, the drone can be programmed to perform a specific action, like hovering or returning to home, to prevent crashes.</li>
+            </ul>
+        
+            <h2>Types of Communication Protocols</h2>
+        
+            <ul>
+                <li><strong>PWM (Pulse Width Modulation):</strong> This is the most basic signal type, where each control channel sends a separate signal wire from the receiver to the flight controller.</li>
+                <li><strong>PPM (Pulse Position Modulation):</strong> This method allows all the channels to be sent through a single signal wire, simplifying the wiring process.</li>
+                <li><strong>SBUS/IBUS:</strong> These are digital protocols that offer faster, more precise communication with less signal delay, making them ideal for racing drones or high-performance models.</li>
+            </ul>
+        
+            <h2>Important Considerations</h2>
+        
+            <ul>
+                <li><strong>Frequency Band:</strong> Choose the right frequency band (e.g., 2.4 GHz or 5.8 GHz) based on the operating environment to minimize interference and ensure a stable connection.</li>
+                <li><strong>Range:</strong> Ensure that the transmitter and receiver offer sufficient range for your drone's intended use, especially if you plan on flying long distances.</li>
+                <li><strong>Latency:</strong> Low latency in communication ensures faster response times, which is crucial for racing or acrobatic drones.</li>
+                <li><strong>Battery Life:</strong> Transmitters are typically battery-powered, so consider the battery life when choosing a model, especially for longer flights.</li>
+            </ul>
+        
+            <h2></h2>
+        
+            <p>The transmitter and receiver form the core communication link between the drone pilot and the drone itself. A reliable transmitter with sufficient channels, range, and low latency, paired with a compatible receiver, ensures smooth, precise, and responsive flight control. Proper selection of these components is essential for optimizing your drone’s performance, whether it’s for casual flying, racing, or professional applications.</p>
+        </main>
+
+       
+    </div>
+</body>
+</html>

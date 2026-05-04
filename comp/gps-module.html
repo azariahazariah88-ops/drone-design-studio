@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPS Module</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: rgba(255, 255, 255, 0.8); /* Slightly transparent background */
+        }
+
+        body {
+            background-image: url('bg1.jpg'); /* Path to your image */
+            background-size: cover; /* Make the background image cover the page */
+            background-position: center; /* Center the background image */
+            background-repeat: repeat; /* Prevent the background from repeating */
+            height: 100vh; /* Make sure the image covers the entire page */
+            margin: 0; /* Remove default margin from the body */
+            font-family: Arial, sans-serif; /* Optional: set font */
+        }
+
+        .form-section {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>GPS Module</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="home.html">Components Overview</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1>GPS Module in Drones</h1>
+
+    <p>A <strong>GPS (Global Positioning System) module</strong> is a crucial component in drones, providing real-time location data that enables navigation, positioning, and autonomous flight. GPS enhances a drone's capabilities by allowing it to know its exact location in relation to the Earth’s surface, facilitating various advanced flight features.</p>
+    <figure>
+        <img src="gp1.jpg" alt="Drone Battery" style="width:300px;">
+        <figcaption>Gps Module</figcaption>
+     </figure>
+    <h2>Key Functions of a GPS Module in Drones</h2>
+
+    <ul>
+        <li><strong>Position Hold:</strong> The GPS allows the drone to lock its position in the air. When this feature is enabled, the drone will automatically hover in place, compensating for wind and other factors, using GPS data to maintain its location.</li>
+        <li><strong>Waypoint Navigation:</strong> GPS enables drones to fly autonomously along pre-programmed routes. By setting multiple waypoints on a map, the drone can navigate from one point to another without manual control.</li>
+        <li><strong>Return to Home (RTH):</strong> GPS data is used for the Return to Home feature, where the drone automatically flies back to its launch point or a designated location. This is especially useful when the drone loses signal or runs low on battery.</li>
+        <li><strong>Geofencing:</strong> GPS modules can establish virtual boundaries, known as geofences. When a drone approaches or crosses these boundaries, the flight controller can restrict the drone’s movement or alert the operator.</li>
+        <li><strong>Follow Me Mode:</strong> In Follow Me mode, the GPS module allows the drone to track and follow the operator or a moving object by constantly updating the target’s GPS coordinates.</li>
+        <li><strong>Altitude Hold:</strong> In conjunction with barometers, GPS can assist in maintaining a specific altitude during flight. By comparing GPS data and barometric pressure, the drone can hold a stable altitude.</li>
+    </ul>
+
+    <h2>Types of GPS Modules Used in Drones</h2>
+
+    <h3>1. Basic GPS Modules</h3>
+    <p>Basic GPS modules provide standard location data, which is sufficient for simple positioning, return-to-home functionality, and waypoint navigation. These modules are commonly found in entry-level or mid-range drones.</p>
+
+    <h3>2. High-Precision GPS (RTK GPS)</h3>
+    <p>High-precision GPS modules, such as Real-Time Kinematic (RTK) GPS, offer centimeter-level accuracy. RTK GPS systems are used in professional drones for surveying, mapping, and other tasks requiring extremely accurate positioning. These systems use correction data from a base station to enhance precision.</p>
+
+    <h2>GPS Accuracy and Performance Factors</h2>
+
+    <ul>
+        <li><strong>Satellite Connectivity:</strong> GPS modules rely on a network of satellites for positioning. The more satellites the GPS module connects to, the more accurate and reliable the location data. Good satellite visibility and connection are crucial for performance.</li>
+        <li><strong>Signal Interference:</strong> Buildings, trees, or weather conditions can cause interference, affecting the quality of the GPS signal. Drones flying in open areas generally experience better GPS performance.</li>
+        <li><strong>GNSS (Global Navigation Satellite System):</strong> Modern drones use GNSS, which includes GPS along with other satellite systems like GLONASS, Galileo, and BeiDou, providing better accuracy by accessing multiple satellite systems.</li>
+        <li><strong>Refresh Rate:</strong> The refresh rate of the GPS module refers to how often it updates the drone’s position. A higher refresh rate provides smoother and more accurate positioning, which is important for fast-moving drones.</li>
+    </ul>
+
+    <h2>GPS-Assisted Flight Modes</h2>
+
+    <ul>
+        <li><strong>GPS Mode:</strong> In this mode, the drone uses GPS to stabilize and maintain its position, allowing the pilot to focus on the camera or other tasks. This is commonly used in aerial photography and surveying.</li>
+        <li><strong>Loiter Mode:</strong> The drone remains in one spot, hovering autonomously using GPS and altitude sensors. It's helpful for tasks that require the drone to stay still, such as inspecting structures.</li>
+        <li><strong>Failsafe Mode:</strong> If the drone loses communication with the controller, the GPS module triggers the failsafe mode, prompting the drone to return to its home position or hover in place.</li>
+    </ul>
+
+    <h2>Important Considerations</h2>
+
+    <ul>
+        <li><strong>Cold Start vs. Hot Start:</strong> GPS modules take longer to acquire satellite connections after being turned on (cold start), whereas a hot start (restarting after recently being used) will connect faster.</li>
+        <li><strong>Accuracy:</strong> GPS modules are accurate to a few meters under normal conditions. However, high-precision GPS systems like RTK GPS can improve accuracy to within centimeters.</li>
+        <li><strong>Power Consumption:</strong> GPS modules require constant power to maintain satellite connectivity. It's important to consider power consumption when using GPS features on smaller drones with limited battery life.</li>
+    </ul>
+
+    <h2></h2>
+    <p>A GPS module is an indispensable component for modern drones, enabling precise navigation, stability, and autonomous flight features. From simple position holding to advanced waypoint navigation and high-precision applications, GPS technology greatly enhances a drone's functionality and versatility.</p>
+        </main>
+
+       
+    </div>
+</body>
+</html>

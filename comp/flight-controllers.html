@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Controllers</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: rgba(255, 255, 255, 0.8); /* Slightly transparent background */
+        }
+
+        body {
+            background-image: url('bg1.jpg'); /* Path to your image */
+            background-size: cover; /* Make the background image cover the page */
+            background-position: center; /* Center the background image */
+            background-repeat: repeat; /* Prevent the background from repeating */
+            height: 100vh; /* Make sure the image covers the entire page */
+            margin: 0; /* Remove default margin from the body */
+            font-family: Arial, sans-serif; /* Optional: set font */
+        }
+
+        .form-section {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Drone Flight Controllers</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="home.html">Components Overview</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1>Flight Controllers in Drones</h1>
+
+    <p>A <strong>flight controller</strong> is the brain of a drone. It is responsible for processing the data from various onboard sensors and translating pilot commands into actions, like adjusting motor speeds for stability and navigation. The flight controller ensures that the drone flies smoothly and responds correctly to user inputs.</p>
+    <figure>
+        <img src="pix.jpg" alt="Drone Battery" style="width:300px;">
+        <figcaption>Pixwak</figcaption>
+     </figure>
+    <h2>Main Functions of a Flight Controller</h2>
+
+    <ul>
+        <li><strong>Stability and Control:</strong> The flight controller uses input from the drone's gyroscope, accelerometer, and sometimes barometer or GPS to maintain stable flight. It makes real-time adjustments to the motors to keep the drone level and on course.</li>
+        <li><strong>Signal Processing:</strong> It processes commands from the radio receiver (which receives input from the pilot's transmitter) and translates them into motor control signals, which are sent to the ESCs (Electronic Speed Controllers).</li>
+        <li><strong>Autopilot and GPS Control:</strong> Advanced flight controllers can integrate with GPS systems to enable autonomous flight features like waypoint navigation, return-to-home (RTH), and even follow-me functions.</li>
+        <li><strong>Flight Modes:</strong> Different flight modes such as angle mode (stabilized flight), acro mode (manual control with no leveling), and altitude hold are enabled by the flight controller to suit different flying styles or needs.</li>
+        <li><strong>Failsafe Functions:</strong> In case of lost signal or low battery, the flight controller can activate safety features like returning to home (RTH) or safely landing the drone.</li>
+    </ul>
+
+    <h2>Types of Flight Controllers</h2>
+
+    <h3>1. Basic Flight Controllers</h3>
+    <p>These are commonly found in toy-grade or entry-level drones and provide basic stabilization and control functions. They may not include GPS or advanced features like waypoint navigation or autonomous flight modes.</p>
+
+    <h3>2. Advanced Flight Controllers</h3>
+    <p>Used in more expensive or professional drones, these flight controllers offer advanced features like GPS integration, autonomous flight modes, and more precise flight control, making them ideal for photography, racing, and industrial drones.</p>
+
+    <h2>Sensors Used in Flight Controllers</h2>
+
+    <ul>
+        <li><strong>Gyroscope:</strong> Measures the drone's angular velocity to help maintain its orientation in flight.</li>
+        <li><strong>Accelerometer:</strong> Measures changes in velocity to determine the drone’s position relative to the ground.</li>
+        <li><strong>Magnetometer:</strong> Acts as a compass to help with navigation and orientation (especially when using GPS).</li>
+        <li><strong>Barometer:</strong> Measures air pressure to estimate the drone’s altitude. This is useful for features like altitude hold and smooth landing.</li>
+        <li><strong>GPS (Global Positioning System):</strong> Provides location data to enable autonomous flight, waypoint navigation, and return-to-home features.</li>
+    </ul>
+
+    <h2>Flight Controller Firmware</h2>
+
+    <ul>
+        <li><strong>Betaflight:</strong> Popular for racing drones and acrobatic flying, Betaflight offers high customization and performance tuning.</li>
+        <li><strong>ArduPilot:</strong> Used in professional and DIY drones, this open-source firmware supports advanced autonomous flight features and is highly versatile.</li>
+        <li><strong>Cleanflight/INAV:</strong> These are common for beginner and intermediate drones, balancing ease of use with customizable features.</li>
+        <li><strong>PX4:</strong> A powerful open-source firmware used in many commercial and industrial drones, offering support for complex operations and customization.</li>
+    </ul>
+
+    <h2>Important Considerations</h2>
+
+    <ul>
+        <li><strong>Processor Speed:</strong> Faster processors allow the flight controller to process sensor data and control signals more quickly, which can improve flight performance, especially in racing or high-performance drones.</li>
+        <li><strong>Sensor Precision:</strong> Higher-quality sensors can improve flight stability and control. More precise gyros and accelerometers provide better data for the flight controller to maintain stable flight.</li>
+        <li><strong>Number of Supported Motors:</strong> Some flight controllers are designed for quadcopters, while others can support more motors for hexacopters or octocopters.</li>
+        <li><strong>Connectivity:</strong> Advanced flight controllers support additional connections for GPS modules, telemetry systems, and even video transmission systems for first-person view (FPV) flying.</li>
+    </ul>
+
+    <h2></h2>
+    <p>The flight controller is the most important component in a drone’s control system, responsible for ensuring stable, responsive flight and enabling advanced features like GPS navigation and autopilot. Choosing the right flight controller depends on the type of drone and the features required, with many options available for beginners, hobbyists, and professionals alike.</p>
+        </main>
+
+       
+    </div>
+</body>
+</html>

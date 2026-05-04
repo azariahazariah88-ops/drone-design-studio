@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telemetry System</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: rgba(255, 255, 255, 0.8); /* Slightly transparent background */
+        }
+
+        body {
+            background-image: url('bg1.jpg'); /* Path to your image */
+            background-size: cover; /* Make the background image cover the page */
+            background-position: center; /* Center the background image */
+            background-repeat: repeat; /* Prevent the background from repeating */
+            height: 100vh; /* Make sure the image covers the entire page */
+            margin: 0; /* Remove default margin from the body */
+            font-family: Arial, sans-serif; /* Optional: set font */
+        }
+
+        .form-section {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Telemetry System</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="home.html">Components Overview</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1>Telemetry System in Drones</h1>
+
+    <p>A <strong>Telemetry System</strong> in drones is used to wirelessly transmit real-time data between the drone and the ground control station (GCS). This data includes crucial information about the drone's status, such as position, altitude, battery level, and system health, enabling the operator to monitor the drone during flight.</p>
+    <figure>
+        <img src="telemetry.jpg" alt="Drone Battery" style="width:300px;">
+        <figcaption>Telemetry</figcaption>
+     </figure>
+    <h2>Key Components of a Drone Telemetry System</h2>
+
+    <ul>
+        <li><strong>Telemetry Module (Transmitter):</strong> Mounted on the drone, the telemetry module collects flight data from the flight controller and transmits it to the ground station over a wireless link.</li>
+        <li><strong>Ground Control Station (Receiver):</strong> The GCS receives the telemetry data from the drone and displays it to the operator, typically via software on a laptop, tablet, or smartphone.</li>
+        <li><strong>Antenna:</strong> Both the drone and ground station use antennas to send and receive telemetry data. The quality of these antennas affects the range and signal strength of the telemetry link.</li>
+    </ul>
+
+    <h2>Data Transmitted in a Telemetry System</h2>
+
+    <ul>
+        <li><strong>GPS Location:</strong> Provides real-time information about the drone's latitude, longitude, altitude, and ground speed.</li>
+        <li><strong>Battery Status:</strong> Displays battery voltage, remaining capacity, and alerts for low battery levels.</li>
+        <li><strong>Flight Parameters:</strong> Includes altitude, airspeed, attitude (roll, pitch, yaw), and heading.</li>
+        <li><strong>System Health:</strong> Reports on motor status, signal strength, and any system warnings or errors.</li>
+        <li><strong>Camera Feed (Optional):</strong> In some advanced drones, telemetry systems can also transmit live video footage from onboard cameras.</li>
+    </ul>
+
+    <h2>Types of Telemetry Systems</h2>
+
+    <h3>1. 2.4 GHz and 915 MHz Systems</h3>
+    <p>These are the most common telemetry systems used in drones, offering a good balance between range, speed, and interference resistance.</p>
+
+    <h3>2. Long-Range Telemetry Systems</h3>
+    <p>For drones that operate over large distances, long-range telemetry systems (e.g., those using 433 MHz) provide extended communication range, sometimes up to 30 km or more.</p>
+
+    <h3>3. Cellular-Based Telemetry</h3>
+    <p>Some drones use cellular networks (4G/5G) for telemetry, which offers the advantage of virtually unlimited range as long as the drone and ground station are within the cellular network coverage area.</p>
+
+    <h2>Telemetry System Functions</h2>
+
+    <ul>
+        <li><strong>Flight Monitoring:</strong> Allows the operator to track the drone’s real-time position and ensure safe operation within the designated flight zone.</li>
+        <li><strong>System Diagnostics:</strong> Monitors the health of the drone, including motor performance, battery levels, and any system warnings, enabling proactive action in case of failures.</li>
+        <li><strong>Mission Planning and Control:</strong> Some telemetry systems allow for sending control commands or modifying the flight plan during the mission. The operator can adjust waypoints or direct the drone to return home based on the telemetry data.</li>
+        <li><strong>Failsafe Actions:</strong> If the telemetry link is lost or the drone encounters a critical issue, failsafe protocols (like Return-to-Home) can be triggered to bring the drone back to safety.</li>
+    </ul>
+
+    <h2>Advantages of Telemetry Systems in Drones</h2>
+
+    <ul>
+        <li><strong>Real-Time Feedback:</strong> Telemetry allows the operator to continuously monitor the drone’s condition and flight status in real-time, ensuring safer and more efficient operation.</li>
+        <li><strong>Improved Safety:</strong> By receiving alerts about low battery levels, signal issues, or motor failures, the operator can respond quickly to potential risks before they become critical.</li>
+        <li><strong>Mission Optimization:</strong> Telemetry systems allow for real-time adjustments to flight paths, improving the overall efficiency and success of the mission.</li>
+        <li><strong>Enhanced Control:</strong> Telemetry enables more precise control over the drone's flight path, positioning, and landing, especially in autonomous or semi-autonomous drones.</li>
+    </ul>
+
+    <h2></h2>
+
+    <p>The telemetry system in drones is an essential feature that provides real-time data exchange between the drone and the ground station. It enhances flight safety, improves mission control, and enables the operator to make informed decisions during flight. By monitoring key metrics like GPS location, battery status, and system health, the telemetry system plays a crucial role in modern drone operations.</p>
+        </main>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drone Component Selector</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .container {
+            width: 70%;
+            max-width: 70%;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: rgba(255, 255, 255, 0.8); /* Slightly transparent background */
+        }
+
+        body {
+            background-image: url('bg.jpg'); /* Path to your image */
+            background-size: cover; /* Make the background image cover the page */
+            background-position: center; /* Center the background image */
+            background-repeat: no-repeat; /* Prevent the background from repeating */
+            height: 100vh; /* Make sure the image covers the entire page */
+            margin: 0; /* Remove default margin from the body */
+            font-family: Arial, sans-serif; /* Optional: set font */
+        }
+
+        .form-section {
+            margin-top: 20px;
+        }
+    </style>
+    <script src="script.js"></script>
+</head>
+
+
+<body></body>
+<div class="container">
+    <h1>Drone Component Selector</h1>
+    <label for="drone-purpose">Select Drone Purpose:</label>
+    <select id="drone-purpose" onchange="displayFrameOptions()">
+        <option value="">--Select Purpose--</option>
+        <option value="surveillance">Surveillance</option>
+        <option value="photography">Photography</option>
+        <option value="freestyle">Freestyle/Racing</option>
+        <option value="fpv">FPV</option>
+        <option value="delivery">Delivery/Cargo</option>
+        <option value="agriculture">Agriculture</option>
+        <option value="inspection">Inspection/Maintenance</option>
+        <option value="rescue">Search and Rescue</option>
+    </select>
+
+    <select id="frame-type" onchange="displayFormSection()">
+        <option value="">--Select Frame--</option>
+        <option value="Quadcopter">Quadcopter</option>
+        <option value="Hexacopter">Hexacopter</option>
+        <option value="Octocopter">Octocopter</option>
+    </select>
+    <button onclick="generateOutput()">Generate Output</button>
+
+
+
+    <div id="surveillance-form" class="form-section hidden">
+        <h2>Surveillance Drone Form</h2>
+        <label for="camera-weight">Camera Weight (grams):</label>
+        <input type="number" id="camera-weight"><br>
+        <label for="flight-duration">Desired Flight Duration (minutes):</label>
+        <input type="number" id="flight-duration"><br>
+
+    </div>
+
+    <div id="photography-form" class="form-section hidden">
+        <h3>Photography Drone Specifications</h3>
+        <label for="camera-weight-photo">Camera Weight (grams):</label>
+        <input type="number" id="camera-weight-photo"><br>
+        <label for="flight-duration-photo">Desired Flight Duration (minutes):</label>
+        <input type="number" id="flight-duration-photo"><br>
+    </div>
+
+    <!-- Freestyle/Racing Drone Form -->
+    <div id="freestyle-form" class="form-section hidden">
+        <h3>Freestyle/Racing Drone Specifications</h3>
+        <label for="weight-freestyle">Drone Weight (grams):</label>
+        <input type="number" id="weight-freestyle"><br>
+        <label for="flight-time-freestyle">Desired Flight Time (minutes):</label>
+        <input type="number" id="flight-time-freestyle"><br>
+    </div>
+
+    <!-- FPV Drone Form -->
+    <div id="fpv-form" class="form-section hidden">
+        <h3>FPV Drone Specifications</h3>
+        <label for="drone-weight-fpv">Drone Weight (grams):</label>
+        <input type="number" id="drone-weight-fpv"><br>
+        <label for="flight-duration-fpv">Desired Flight Duration (minutes):</label>
+        <input type="number" id="flight-duration-fpv"><br>
+    </div>
+
+    <!-- Delivery/Cargo Drone Form -->
+    <div id="delivery-form" class="form-section hidden">
+        <h3>Delivery/Cargo Drone Specifications</h3>
+        <label for="payload-weight">Payload Weight (grams):</label>
+        <input type="number" id="payload-weight"><br>
+        <label for="flight-time-delivery">Desired Flight Time (minutes):</label>
+        <input type="number" id="flight-time-delivery"><br>
+    </div>
+
+    <!-- Agriculture Drone Form -->
+    <div id="agriculture-form" class="form-section hidden">
+        <h3>Agriculture Drone Specifications</h3>
+        <label for="spray-capacity">Spray Tank Capacity (liters):</label>
+        <input type="number" id="spray-capacity"><br>
+        <label for="flight-duration-agriculture">Desired Flight Duration (minutes):</label>
+        <input type="number" id="flight-duration-agriculture"><br>
+    </div>
+
+    <!-- Inspection/Maintenance Drone Form -->
+    <div id="inspection-form" class="form-section hidden">
+        <h3>Inspection/Maintenance Drone Specifications</h3>
+        <label for="payload-weight-inspection">Payload weight (gram):</label>
+        <input type="number" id="payload-weight-inspection"><br>
+        <label for="flight-time-inspection">Desired Flight Duration (minutes):</label>
+        <input type="number" id="flight-time-inspection"><br>
+    </div>
+
+    <!-- Search and Rescue Drone Form -->
+    <div id="rescue-form" class="form-section hidden">
+        <h3>Search and Rescue Drone Specifications</h3>
+        <label for="flight-time-rescue">Desired Flight Time (minutes):</label>
+        <input type="number" id="flight-time-rescue"><br>
+        <label for="payload-capacity-rescue">Payload Capacity (grams):</label>
+        <input type="number" id="payload-capacity-rescue"><br>
+    </div>
+
+
+
+
+    <div id="output-section" class="form-section hidden">
+        <h2>Generated Output:</h2>
+        <div id="output"></div>
+    </div>
+</div>
+</body>
+
+</html>

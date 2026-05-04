@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensors</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: rgba(255, 255, 255, 0.8); /* Slightly transparent background */
+        }
+
+        body {
+            background-image: url('bg1.jpg'); /* Path to your image */
+            background-size: cover; /* Make the background image cover the page */
+            background-position: center; /* Center the background image */
+            background-repeat: repeat; /* Prevent the background from repeating */
+            height: 100vh; /* Make sure the image covers the entire page */
+            margin: 0; /* Remove default margin from the body */
+            font-family: Arial, sans-serif; /* Optional: set font */
+        }
+
+        .form-section {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sensors</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="home.html">Components Overview</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1>Sensors Used in Drones</h1>
+
+            <p>Drones rely on a variety of sensors to gather information about their environment, enhance navigation, and improve flight stability. These sensors play a crucial role in ensuring safe and efficient operation, enabling drones to perform various tasks from simple flights to complex autonomous missions.</p>
+        
+            <h2>Key Types of Sensors in Drones</h2>
+        
+            <h3>1. Inertial Measurement Unit (IMU)</h3>
+            <p>An IMU is a critical sensor in drones that combines accelerometers and gyroscopes to measure linear acceleration and angular velocity.</p>
+            <ul>
+                <li><strong>Function:</strong> It helps determine the drone's orientation and motion, providing essential data for flight stabilization and control.</li>
+                <li><strong>Application:</strong> Used in flight controllers to maintain stability during flight and assist in autonomous navigation.</li>
+            </ul>
+        
+            <h3>2. GPS (Global Positioning System)</h3>
+            <p>GPS sensors provide location data to the drone, allowing it to determine its position on Earth.</p>
+            <ul>
+                <li><strong>Function:</strong> Helps in navigation, waypoint following, and geofencing to keep the drone within a designated area.</li>
+                <li><strong>Application:</strong> Essential for long-distance flights, aerial mapping, and surveying applications.</li>
+            </ul>
+        
+            <h3>3. Barometer</h3>
+            <p>A barometer measures atmospheric pressure to determine altitude.</p>
+            <ul>
+                <li><strong>Function:</strong> Provides altitude information that helps the drone maintain a stable flight height.</li>
+                <li><strong>Application:</strong> Often used in conjunction with GPS for accurate altitude readings.</li>
+            </ul>
+        
+            <h3>4. Ultrasonic Sensors</h3>
+            <p>Ultrasonic sensors use sound waves to measure distance to obstacles below the drone.</p>
+            <ul>
+                <li><strong>Function:</strong> Measures altitude above ground and assists in obstacle avoidance.</li>
+                <li><strong>Application:</strong> Useful in indoor environments where GPS signals may be weak or unavailable.</li>
+            </ul>
+        
+            <h3>5. Lidar (Light Detection and Ranging)</h3>
+            <p>Lidar sensors use laser beams to create high-resolution maps of the environment.</p>
+            <ul>
+                <li><strong>Function:</strong> Measures distances by sending laser pulses and calculating the time it takes for them to return.</li>
+                <li><strong>Application:</strong> Commonly used in surveying, mapping, and autonomous navigation.</li>
+            </ul>
+        
+            <h3>6. Optical Flow Sensors</h3>
+            <p>These sensors detect motion based on the changes in patterns observed in the camera feed.</p>
+            <ul>
+                <li><strong>Function:</strong> Helps determine the drone's velocity relative to the ground, providing additional stability.</li>
+                <li><strong>Application:</strong> Often used in indoor navigation and situations where GPS signals are weak.</li>
+            </ul>
+        
+            <h3>7. Compass (Magnetometer)</h3>
+            <p>Compass sensors detect the Earth's magnetic field to determine the drone's heading.</p>
+            <ul>
+                <li><strong>Function:</strong> Provides directional information, crucial for navigation and maintaining a specific flight path.</li>
+                <li><strong>Application:</strong> Works alongside GPS for precise navigation and orientation.</li>
+            </ul>
+        
+            <h2>Importance of Sensors in Drones</h2>
+            <ul>
+                <li><strong>Stability and Control:</strong> Sensors like IMUs and GPS help maintain stable flight and precise control, which is essential for safe operations.</li>
+                <li><strong>Autonomous Flight:</strong> A combination of sensors allows drones to navigate and perform tasks autonomously, such as mapping, surveillance, and delivery.</li>
+                <li><strong>Obstacle Avoidance:</strong> Sensors like ultrasonic and Lidar enable drones to detect and avoid obstacles, enhancing flight safety.</li>
+                <li><strong>Data Collection:</strong> Many sensors allow drones to gather environmental data for applications in agriculture, environmental monitoring, and disaster response.</li>
+            </ul>
+        
+            <h2></h2>
+            <p>Sensors are vital components in drones, enhancing their functionality, stability, and ability to operate in various environments. Understanding the different types of sensors and their roles is crucial for optimizing drone performance and ensuring safe operations.</p>
+        </main>
+
+       
+    </div>
+</body>
+</html>

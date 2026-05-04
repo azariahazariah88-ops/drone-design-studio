@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMU (Inertial Measurement Unit)</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 100%;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            background-color: rgba(255, 255, 255, 0.8); /* Slightly transparent background */
+        }
+
+        body {
+            background-image: url('bg1.jpg'); /* Path to your image */
+            background-size: cover; /* Make the background image cover the page */
+            background-position: center; /* Center the background image */
+            background-repeat: no-repeat; /* Prevent the background from repeating */
+            height: 100vh; /* Make sure the image covers the entire page */
+            margin: 0; /* Remove default margin from the body */
+            font-family: Arial, sans-serif; /* Optional: set font */
+        }
+
+        .form-section {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>IMU (Inertial Measurement Unit)</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="home.html">Components Overview</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1>Inertial Measurement Unit (IMU) in Drones</h1>
+
+    <p>An <strong>Inertial Measurement Unit (IMU)</strong> is a crucial component in drones responsible for measuring the drone’s orientation, velocity, and acceleration. It provides the flight controller with the necessary data to maintain stability, control movements, and ensure accurate navigation.</p>
+
+    <h2>Components of an IMU</h2>
+    <p>The IMU consists of multiple sensors that work together to provide information about the drone’s motion and orientation:</p>
+    
+    <ul>
+        <li><strong>Accelerometer:</strong> Measures the drone’s linear acceleration in three directions (X, Y, and Z). It helps the flight controller understand changes in speed and movement.</li>
+        <li><strong>Gyroscope:</strong> Measures the rotational velocity or angular rate of the drone around its axes. This helps in maintaining the drone's orientation (roll, pitch, and yaw).</li>
+        <li><strong>Magnetometer:</strong> Measures the strength and direction of the Earth's magnetic field. It acts as a compass and helps the drone determine its heading or direction relative to the Earth's magnetic poles.</li>
+    </ul>
+
+    <h2>How the IMU Works</h2>
+
+    <ul>
+        <li><strong>Orientation Tracking:</strong> The IMU continuously tracks the drone’s orientation in 3D space (roll, pitch, and yaw). By processing data from the gyroscope and accelerometer, the flight controller can determine whether the drone is tilting, rotating, or maintaining a stable position.</li>
+        <li><strong>Stability Control:</strong> The flight controller uses the IMU data to make rapid adjustments to the motors' speed to keep the drone stable during flight. This is especially important in maintaining hover and during sudden movements or wind disturbances.</li>
+        <li><strong>Position Estimation:</strong> Although an IMU does not provide direct positional data (like GPS), it helps the flight controller estimate changes in position over short periods by integrating acceleration data from the accelerometer.</li>
+        <li><strong>Navigation Assistance:</strong> Combined with other sensors like GPS and barometers, the IMU helps the drone understand its movement in the air and make corrections for smooth and accurate navigation.</li>
+    </ul>
+
+    <h2>Importance of IMU in Drones</h2>
+
+    <ul>
+        <li><strong>Flight Stability:</strong> The IMU is vital for maintaining the drone’s balance and stability, especially in challenging conditions like strong winds or during rapid maneuvers.</li>
+        <li><strong>Autonomous Flight:</strong> For drones that perform autonomous missions, such as mapping or inspection, the IMU works in conjunction with GPS to provide real-time data on orientation and movement, enabling precise navigation without manual control.</li>
+        <li><strong>Acrobatic Flying:</strong> Drones performing aerobatics or racing rely heavily on the IMU for quick, real-time data on orientation and movement to execute sharp turns, flips, and rolls.</li>
+    </ul>
+
+    <h2>IMU Calibration</h2>
+
+    <p>IMU sensors can drift over time, resulting in inaccurate data. To ensure accurate readings, the IMU must be calibrated regularly:</p>
+
+    <ul>
+        <li><strong>Gyroscope Calibration:</strong> Ensures the drone can detect even small rotational movements accurately. This is usually done by keeping the drone still during the calibration process.</li>
+        <li><strong>Accelerometer Calibration:</strong> Involves placing the drone on a flat surface to ensure it accurately detects the direction of gravity and linear acceleration.</li>
+        <li><strong>Magnetometer Calibration:</strong> Often involves rotating the drone in different orientations to capture the magnetic field data for correcting heading measurements.</li>
+    </ul>
+
+    <h2></h2>
+    <p>The IMU is one of the most critical components in a drone, providing data on orientation, movement, and acceleration. This real-time information allows the flight controller to maintain stable flight, perform complex maneuvers, and assist in autonomous navigation. Proper calibration and maintenance of the IMU are essential for the best flight performance and accuracy.</p>
+
+</body>
+        </main>
+
+        
+    </div>
+</body>
+</html>
